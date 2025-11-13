@@ -1,0 +1,7 @@
+{
+  "name": "Cross-Platform Content Catalyst",
+  "description": "An AI-powered social media assistant that generates tailored posts and images from a single idea, now with voice input.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
